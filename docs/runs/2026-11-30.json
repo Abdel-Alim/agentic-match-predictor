@@ -1,0 +1,73 @@
+{
+  "generated_at": "2026-11-30T17:18:31.682563+00:00",
+  "run_date": "2026-11-30",
+  "fixture_date": "2026-11-30",
+  "predictions": [
+    {
+      "league_code": "I1",
+      "league_name": "Serie A",
+      "date": "2026-11-30",
+      "kickoff": "17:30",
+      "home": "Lecce",
+      "away": "Atalanta",
+      "p_home": 0.2002,
+      "p_draw": 0.259,
+      "p_away": 0.5408,
+      "pick": "away",
+      "confidence": "medium",
+      "factors": [
+        "الضيف أقوى بـ 70 نقطة إيلو (شاملة أفضلية اللعب على أرضه)",
+        "فورما المضيف أفضل في آخر 5 مباريات (2.0 مقابل 1.0 نقطة لكل مباراة)"
+      ],
+      "status": "predicted"
+    },
+    {
+      "league_code": "I1",
+      "league_name": "Serie A",
+      "date": "2026-11-30",
+      "kickoff": "19:45",
+      "home": "Cagliari",
+      "away": "Milan",
+      "p_home": 0.2361,
+      "p_draw": 0.2601,
+      "p_away": 0.5038,
+      "pick": "away",
+      "confidence": "medium",
+      "factors": [
+        "الضيف أقوى بـ 58 نقطة إيلو (شاملة أفضلية اللعب على أرضه)",
+        "فورما المضيف أفضل في آخر 5 مباريات (2.0 مقابل 0.8 نقطة لكل مباراة)",
+        "دفاع الضيف يستقبل أقل (1.5) مما يسجّل المضيف (1.0)"
+      ],
+      "status": "predicted"
+    },
+    {
+      "league_code": "SP1",
+      "league_name": "La Liga",
+      "date": "2026-11-30",
+      "kickoff": "20:00",
+      "home": "Espanol",
+      "away": "Getafe",
+      "p_home": 0.3559,
+      "p_draw": 0.3075,
+      "p_away": 0.3367,
+      "pick": "home",
+      "confidence": "low",
+      "factors": [
+        "الفريقان متقاربان في التقييم والفورما ومعدلات الأهداف"
+      ],
+      "status": "predicted"
+    }
+  ],
+  "warnings": [],
+  "summary": [
+    "3 مباريات متوقعة عبر 2 دوريات. أقوى ترجيح: ليتشي ضد أتالانتا - أتالانتا بنسبة 54%."
+  ],
+  "report": [
+    "scout: 3 fixtures for 2026-11-30 (on target date)",
+    "analyst: 7082 historical matches replayed, 3 fixtures featured",
+    "predictor: retrained (model age 26.8h > 20h), 5330 train / 1752 holdout",
+    "predictor: 3 predicted, 0 abstained",
+    "critic: all checks passed",
+    "pundit: summary written"
+  ]
+}
