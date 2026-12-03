@@ -1,0 +1,36 @@
+{
+  "generated_at": "2026-12-03T05:28:02.458696+00:00",
+  "run_date": "2026-12-03",
+  "fixture_date": "2026-12-03",
+  "predictions": [
+    {
+      "league_code": "E0",
+      "league_name": "Premier League",
+      "date": "2026-12-03",
+      "kickoff": "20:00",
+      "home": "Tottenham",
+      "away": "Fulham",
+      "p_home": 0.3196,
+      "p_draw": 0.299,
+      "p_away": 0.3814,
+      "pick": "away",
+      "confidence": "low",
+      "factors": [
+        "الفريقان متقاربان في التقييم والفورما ومعدلات الأهداف"
+      ],
+      "status": "predicted"
+    }
+  ],
+  "warnings": [],
+  "summary": [
+    "1 مباريات متوقعة عبر 1 دوريات. أقوى ترجيح: توتنهام هوتسبير ضد فولهام - فولهام بنسبة 38%."
+  ],
+  "report": [
+    "scout: 1 fixtures for 2026-12-03 (on target date)",
+    "analyst: 7082 historical matches replayed, 1 fixtures featured",
+    "predictor: retrained (model age 29.3h > 20h), 5330 train / 1752 holdout",
+    "predictor: 1 predicted, 0 abstained",
+    "critic: all checks passed",
+    "pundit: summary written"
+  ]
+}
