@@ -1,0 +1,294 @@
+{
+  "generated_at": "2026-12-06T14:38:33.672643+00:00",
+  "run_date": "2026-12-06",
+  "fixture_date": "2026-12-06",
+  "predictions": [
+    {
+      "league_code": "D1",
+      "league_name": "Bundesliga",
+      "date": "2026-12-06",
+      "kickoff": "14:30",
+      "home": "Schalke 04",
+      "away": "Dortmund",
+      "p_home": 0.1603,
+      "p_draw": 0.2412,
+      "p_away": 0.5986,
+      "pick": "away",
+      "confidence": "high",
+      "factors": [
+        "الضيف أقوى بـ 85 نقطة إيلو (شاملة أفضلية اللعب على أرضه)",
+        "هجوم المضيف (1.5 هدف/مباراة) أمام دفاع الضيف (0.9 هدف/مباراة)"
+      ],
+      "status": "predicted"
+    },
+    {
+      "league_code": "E0",
+      "league_name": "Premier League",
+      "date": "2026-12-06",
+      "kickoff": "14:00",
+      "home": "Everton",
+      "away": "Fulham",
+      "p_home": 0.4437,
+      "p_draw": 0.2739,
+      "p_away": 0.2824,
+      "pick": "home",
+      "confidence": "low",
+      "factors": [
+        "المضيف أقوى بـ 53 نقطة إيلو (شاملة أفضلية اللعب على أرضه)",
+        "فورما الضيف أفضل في آخر 5 مباريات (0.4 مقابل 1.4 نقطة لكل مباراة)",
+        "هجوم المضيف (1.5 هدف/مباراة) أمام دفاع الضيف (0.9 هدف/مباراة)"
+      ],
+      "status": "predicted"
+    },
+    {
+      "league_code": "E0",
+      "league_name": "Premier League",
+      "date": "2026-12-06",
+      "kickoff": "14:00",
+      "home": "Newcastle",
+      "away": "Sunderland",
+      "p_home": 0.4485,
+      "p_draw": 0.2764,
+      "p_away": 0.2751,
+      "pick": "home",
+      "confidence": "low",
+      "factors": [
+        "المضيف أقوى بـ 73 نقطة إيلو (شاملة أفضلية اللعب على أرضه)"
+      ],
+      "status": "predicted"
+    },
+    {
+      "league_code": "E0",
+      "league_name": "Premier League",
+      "date": "2026-12-06",
+      "kickoff": "16:30",
+      "home": "Tottenham",
+      "away": "Arsenal",
+      "p_home": 0.0983,
+      "p_draw": 0.1968,
+      "p_away": 0.7049,
+      "pick": "away",
+      "confidence": "high",
+      "factors": [
+        "الضيف أقوى بـ 172 نقطة إيلو (شاملة أفضلية اللعب على أرضه)",
+        "فورما الضيف أفضل في آخر 5 مباريات (2.0 مقابل 3.0 نقطة لكل مباراة)"
+      ],
+      "status": "predicted"
+    },
+    {
+      "league_code": "F1",
+      "league_name": "Ligue 1",
+      "date": "2026-12-06",
+      "kickoff": "14:00",
+      "home": "Troyes",
+      "away": "Lyon",
+      "p_home": 0.2115,
+      "p_draw": 0.2705,
+      "p_away": 0.518,
+      "pick": "away",
+      "confidence": "medium",
+      "factors": [
+        "الضيف أقوى بـ 48 نقطة إيلو (شاملة أفضلية اللعب على أرضه)",
+        "فورما الضيف أفضل في آخر 5 مباريات (0.4 مقابل 1.8 نقطة لكل مباراة)",
+        "دفاع الضيف يستقبل أقل (1.4) مما يسجّل المضيف (0.7)"
+      ],
+      "status": "predicted"
+    },
+    {
+      "league_code": "F1",
+      "league_name": "Ligue 1",
+      "date": "2026-12-06",
+      "kickoff": "16:15",
+      "home": "Rennes",
+      "away": "Brest",
+      "p_home": 0.633,
+      "p_draw": 0.2135,
+      "p_away": 0.1536,
+      "pick": "home",
+      "confidence": "high",
+      "factors": [
+        "المضيف أقوى بـ 145 نقطة إيلو (شاملة أفضلية اللعب على أرضه)",
+        "فورما المضيف أفضل في آخر 5 مباريات (1.8 مقابل 0.4 نقطة لكل مباراة)"
+      ],
+      "status": "predicted"
+    },
+    {
+      "league_code": "F1",
+      "league_name": "Ligue 1",
+      "date": "2026-12-06",
+      "kickoff": "19:45",
+      "home": "Marseille",
+      "away": "Nice",
+      "p_home": 0.6099,
+      "p_draw": 0.2502,
+      "p_away": 0.1399,
+      "pick": "home",
+      "confidence": "high",
+      "factors": [
+        "المضيف أقوى بـ 165 نقطة إيلو (شاملة أفضلية اللعب على أرضه)"
+      ],
+      "status": "predicted"
+    },
+    {
+      "league_code": "I1",
+      "league_name": "Serie A",
+      "date": "2026-12-06",
+      "kickoff": "11:30",
+      "home": "Genoa",
+      "away": "Torino",
+      "p_home": 0.3878,
+      "p_draw": 0.2826,
+      "p_away": 0.3296,
+      "pick": "home",
+      "confidence": "low",
+      "factors": [
+        "المضيف أقوى بـ 56 نقطة إيلو (شاملة أفضلية اللعب على أرضه)",
+        "دفاع الضيف يستقبل أقل (1.4) مما يسجّل المضيف (0.7)"
+      ],
+      "status": "predicted"
+    },
+    {
+      "league_code": "I1",
+      "league_name": "Serie A",
+      "date": "2026-12-06",
+      "kickoff": "14:00",
+      "home": "Lazio",
+      "away": "Atalanta",
+      "p_home": 0.3942,
+      "p_draw": 0.2741,
+      "p_away": 0.3317,
+      "pick": "home",
+      "confidence": "low",
+      "factors": [
+        "الفريقان متقاربان في التقييم والفورما ومعدلات الأهداف"
+      ],
+      "status": "predicted"
+    },
+    {
+      "league_code": "I1",
+      "league_name": "Serie A",
+      "date": "2026-12-06",
+      "kickoff": "17:00",
+      "home": "Juventus",
+      "away": "Udinese",
+      "p_home": 0.6271,
+      "p_draw": 0.2487,
+      "p_away": 0.1242,
+      "pick": "home",
+      "confidence": "high",
+      "factors": [
+        "المضيف أقوى بـ 191 نقطة إيلو (شاملة أفضلية اللعب على أرضه)"
+      ],
+      "status": "predicted"
+    },
+    {
+      "league_code": "I1",
+      "league_name": "Serie A",
+      "date": "2026-12-06",
+      "kickoff": "19:45",
+      "home": "Milan",
+      "away": "Parma",
+      "p_home": 0.5763,
+      "p_draw": 0.2765,
+      "p_away": 0.1472,
+      "pick": "home",
+      "confidence": "high",
+      "factors": [
+        "المضيف أقوى بـ 170 نقطة إيلو (شاملة أفضلية اللعب على أرضه)"
+      ],
+      "status": "predicted"
+    },
+    {
+      "league_code": "SP1",
+      "league_name": "La Liga",
+      "date": "2026-12-06",
+      "kickoff": "13:00",
+      "home": "Osasuna",
+      "away": "Elche",
+      "p_home": 0.4171,
+      "p_draw": 0.2747,
+      "p_away": 0.3082,
+      "pick": "home",
+      "confidence": "low",
+      "factors": [
+        "المضيف أقوى بـ 58 نقطة إيلو (شاملة أفضلية اللعب على أرضه)",
+        "فورما الضيف أفضل في آخر 5 مباريات (0.0 مقابل 1.0 نقطة لكل مباراة)"
+      ],
+      "status": "predicted"
+    },
+    {
+      "league_code": "SP1",
+      "league_name": "La Liga",
+      "date": "2026-12-06",
+      "kickoff": "15:15",
+      "home": "Ath Bilbao",
+      "away": "Real Madrid",
+      "p_home": 0.1421,
+      "p_draw": 0.2063,
+      "p_away": 0.6516,
+      "pick": "away",
+      "confidence": "high",
+      "factors": [
+        "الضيف أقوى بـ 128 نقطة إيلو (شاملة أفضلية اللعب على أرضه)",
+        "فورما الضيف أفضل في آخر 5 مباريات (0.8 مقابل 2.4 نقطة لكل مباراة)"
+      ],
+      "status": "predicted"
+    },
+    {
+      "league_code": "SP1",
+      "league_name": "La Liga",
+      "date": "2026-12-06",
+      "kickoff": "17:30",
+      "home": "Getafe",
+      "away": "Valencia",
+      "p_home": 0.3721,
+      "p_draw": 0.2821,
+      "p_away": 0.3458,
+      "pick": "home",
+      "confidence": "low",
+      "factors": [
+        "الفريقان متقاربان في التقييم والفورما ومعدلات الأهداف"
+      ],
+      "status": "predicted"
+    },
+    {
+      "league_code": "SP1",
+      "league_name": "La Liga",
+      "date": "2026-12-06",
+      "kickoff": "20:00",
+      "home": "Ath Madrid",
+      "away": "Betis",
+      "p_home": 0.4332,
+      "p_draw": 0.2932,
+      "p_away": 0.2736,
+      "pick": "home",
+      "confidence": "low",
+      "factors": [
+        "المضيف أقوى بـ 86 نقطة إيلو (شاملة أفضلية اللعب على أرضه)"
+      ],
+      "status": "predicted"
+    },
+    {
+      "league_code": "D1",
+      "league_name": "Bundesliga",
+      "date": "2026-12-06",
+      "kickoff": "16:30",
+      "home": "Elversberg",
+      "away": "Stuttgart",
+      "status": "abstained",
+      "reason": "سجلّ غير كافٍ (المضيف 0، الضيف 10 مباريات)"
+    }
+  ],
+  "warnings": [],
+  "summary": [
+    "15 مباريات متوقعة عبر 5 دوريات. أقوى ترجيح: توتنهام هوتسبير ضد أرسنال - أرسنال بنسبة 70%."
+  ],
+  "report": [
+    "scout: 16 fixtures for 2026-12-06 (on target date)",
+    "analyst: 7082 historical matches replayed, 16 fixtures featured",
+    "predictor: retrained (model age 24.0h > 20h), 5330 train / 1752 holdout",
+    "predictor: 15 predicted, 1 abstained",
+    "critic: all checks passed",
+    "pundit: summary written"
+  ]
+}
