@@ -1,56 +1,11 @@
 {
-  "generated_at": "2026-12-07T17:26:29.540907+00:00",
-  "run_date": "2026-12-07",
-  "fixture_date": "2026-12-07",
-  "predictions": [
-    {
-      "league_code": "I1",
-      "league_name": "Serie A",
-      "date": "2026-12-07",
-      "kickoff": "17:30",
-      "home": "Venezia",
-      "away": "Sassuolo",
-      "p_home": 0.3596,
-      "p_draw": 0.2855,
-      "p_away": 0.3549,
-      "pick": "home",
-      "confidence": "low",
-      "factors": [
-        "الفريقان متقاربان في التقييم والفورما ومعدلات الأهداف"
-      ],
-      "status": "predicted"
-    },
-    {
-      "league_code": "I1",
-      "league_name": "Serie A",
-      "date": "2026-12-07",
-      "kickoff": "19:45",
-      "home": "Fiorentina",
-      "away": "Cagliari",
-      "p_home": 0.5417,
-      "p_draw": 0.2641,
-      "p_away": 0.1942,
-      "pick": "home",
-      "confidence": "medium",
-      "factors": [
-        "المضيف أقوى بـ 119 نقطة إيلو (شاملة أفضلية اللعب على أرضه)",
-        "فورما الضيف أفضل في آخر 5 مباريات (1.2 مقابل 2.0 نقطة لكل مباراة)"
-      ],
-      "status": "predicted"
-    },
-    {
-      "league_code": "SP1",
-      "league_name": "La Liga",
-      "date": "2026-12-07",
-      "kickoff": "20:00",
-      "home": "Sevilla",
-      "away": "Malaga",
-      "status": "abstained",
-      "reason": "سجلّ غير كافٍ (المضيف 10، الضيف 0 مباريات)"
-    }
-  ],
+  "generated_at": "2026-12-08T17:00:58.142466+00:00",
+  "run_date": "2026-12-08",
+  "fixture_date": "2026-12-08",
+  "predictions": [],
   "warnings": [],
   "summary": [
-    "2 مباريات متوقعة عبر 1 دوريات. أقوى ترجيح: فيورنتينا ضد كالياري - فيورنتينا بنسبة 54%."
+    "تعذّر إنتاج أي توقعات في هذا التشغيل.",
+    "لا توجد مباريات اليوم ولا ضمن نافذة البحث القادمة"
   ]
 }
