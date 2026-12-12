@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T22:16:24.153678+00:00",
+  "generated_at": "2026-12-12T20:58:45.070236+00:00",
   "run_date": "2026-12-12",
   "fixture_date": "2026-12-12",
   "predictions": [
@@ -356,7 +356,7 @@
   "report": [
     "scout: 21 fixtures for 2026-12-12 (on target date)",
     "analyst: 7082 historical matches replayed, 21 fixtures featured",
-    "predictor: retrained (model age 25.1h > 20h), 5330 train / 1752 holdout",
+    "predictor: retrained (model age 22.7h > 20h), 5330 train / 1752 holdout",
     "predictor: 17 predicted, 4 abstained",
     "critic: all checks passed",
     "pundit: summary written"
