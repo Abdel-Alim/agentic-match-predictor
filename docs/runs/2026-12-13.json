@@ -1,0 +1,338 @@
+{
+  "generated_at": "2026-12-13T20:13:38.629970+00:00",
+  "run_date": "2026-12-13",
+  "fixture_date": "2026-12-13",
+  "predictions": [
+    {
+      "league_code": "D1",
+      "league_name": "Bundesliga",
+      "date": "2026-12-13",
+      "kickoff": "14:30",
+      "home": "Mainz",
+      "away": "Freiburg",
+      "p_home": 0.4366,
+      "p_draw": 0.2509,
+      "p_away": 0.3125,
+      "pick": "home",
+      "confidence": "low",
+      "factors": [
+        "المضيف أقوى بـ 53 نقطة إيلو (شاملة أفضلية اللعب على أرضه)"
+      ],
+      "status": "predicted"
+    },
+    {
+      "league_code": "D1",
+      "league_name": "Bundesliga",
+      "date": "2026-12-13",
+      "kickoff": "16:30",
+      "home": "Hoffenheim",
+      "away": "Bayern Munich",
+      "p_home": 0.1033,
+      "p_draw": 0.1799,
+      "p_away": 0.7168,
+      "pick": "away",
+      "confidence": "high",
+      "factors": [
+        "الضيف أقوى بـ 128 نقطة إيلو (شاملة أفضلية اللعب على أرضه)"
+      ],
+      "status": "predicted"
+    },
+    {
+      "league_code": "D1",
+      "league_name": "Bundesliga",
+      "date": "2026-12-13",
+      "kickoff": "18:30",
+      "home": "Werder Bremen",
+      "away": "Leverkusen",
+      "p_home": 0.1655,
+      "p_draw": 0.2028,
+      "p_away": 0.6316,
+      "pick": "away",
+      "confidence": "high",
+      "factors": [
+        "الضيف أقوى بـ 97 نقطة إيلو (شاملة أفضلية اللعب على أرضه)",
+        "دفاع الضيف يستقبل أقل (1.8) مما يسجّل المضيف (1.2)"
+      ],
+      "status": "predicted"
+    },
+    {
+      "league_code": "E0",
+      "league_name": "Premier League",
+      "date": "2026-12-13",
+      "kickoff": "14:00",
+      "home": "Arsenal",
+      "away": "Bournemouth",
+      "p_home": 0.6083,
+      "p_draw": 0.2552,
+      "p_away": 0.1365,
+      "pick": "home",
+      "confidence": "high",
+      "factors": [
+        "المضيف أقوى بـ 178 نقطة إيلو (شاملة أفضلية اللعب على أرضه)",
+        "فورما المضيف أفضل في آخر 5 مباريات (3.0 مقابل 1.8 نقطة لكل مباراة)",
+        "هجوم المضيف (1.5 هدف/مباراة) أمام دفاع الضيف (0.8 هدف/مباراة)"
+      ],
+      "status": "predicted"
+    },
+    {
+      "league_code": "E0",
+      "league_name": "Premier League",
+      "date": "2026-12-13",
+      "kickoff": "14:00",
+      "home": "Brighton",
+      "away": "Everton",
+      "p_home": 0.5109,
+      "p_draw": 0.2491,
+      "p_away": 0.24,
+      "pick": "home",
+      "confidence": "medium",
+      "factors": [
+        "المضيف أقوى بـ 98 نقطة إيلو (شاملة أفضلية اللعب على أرضه)"
+      ],
+      "status": "predicted"
+    },
+    {
+      "league_code": "E0",
+      "league_name": "Premier League",
+      "date": "2026-12-13",
+      "kickoff": "14:00",
+      "home": "Sunderland",
+      "away": "Nott'm Forest",
+      "p_home": 0.3797,
+      "p_draw": 0.2852,
+      "p_away": 0.3351,
+      "pick": "home",
+      "confidence": "low",
+      "factors": [
+        "المضيف أقوى بـ 63 نقطة إيلو (شاملة أفضلية اللعب على أرضه)"
+      ],
+      "status": "predicted"
+    },
+    {
+      "league_code": "E0",
+      "league_name": "Premier League",
+      "date": "2026-12-13",
+      "kickoff": "19:00",
+      "home": "Crystal Palace",
+      "away": "Man United",
+      "p_home": 0.2226,
+      "p_draw": 0.2532,
+      "p_away": 0.5242,
+      "pick": "away",
+      "confidence": "medium",
+      "factors": [
+        "الضيف أقوى بـ 48 نقطة إيلو (شاملة أفضلية اللعب على أرضه)",
+        "فورما الضيف أفضل في آخر 5 مباريات (0.4 مقابل 2.6 نقطة لكل مباراة)"
+      ],
+      "status": "predicted"
+    },
+    {
+      "league_code": "F1",
+      "league_name": "Ligue 1",
+      "date": "2026-12-13",
+      "kickoff": "14:00",
+      "home": "Lorient",
+      "away": "Lille",
+      "p_home": 0.2689,
+      "p_draw": 0.2585,
+      "p_away": 0.4726,
+      "pick": "away",
+      "confidence": "medium",
+      "factors": [
+        "هجوم المضيف (1.4 هدف/مباراة) أمام دفاع الضيف (0.6 هدف/مباراة)"
+      ],
+      "status": "predicted"
+    },
+    {
+      "league_code": "F1",
+      "league_name": "Ligue 1",
+      "date": "2026-12-13",
+      "kickoff": "16:15",
+      "home": "Rennes",
+      "away": "Monaco",
+      "p_home": 0.4616,
+      "p_draw": 0.2371,
+      "p_away": 0.3012,
+      "pick": "home",
+      "confidence": "medium",
+      "factors": [
+        "المضيف أقوى بـ 62 نقطة إيلو (شاملة أفضلية اللعب على أرضه)",
+        "فورما المضيف أفضل في آخر 5 مباريات (1.8 مقابل 1.0 نقطة لكل مباراة)"
+      ],
+      "status": "predicted"
+    },
+    {
+      "league_code": "F1",
+      "league_name": "Ligue 1",
+      "date": "2026-12-13",
+      "kickoff": "19:45",
+      "home": "Lyon",
+      "away": "Marseille",
+      "p_home": 0.4403,
+      "p_draw": 0.2812,
+      "p_away": 0.2785,
+      "pick": "home",
+      "confidence": "low",
+      "factors": [
+        "المضيف أقوى بـ 69 نقطة إيلو (شاملة أفضلية اللعب على أرضه)"
+      ],
+      "status": "predicted"
+    },
+    {
+      "league_code": "I1",
+      "league_name": "Serie A",
+      "date": "2026-12-13",
+      "kickoff": "11:30",
+      "home": "Lazio",
+      "away": "Roma",
+      "p_home": 0.2839,
+      "p_draw": 0.2676,
+      "p_away": 0.4485,
+      "pick": "away",
+      "confidence": "low",
+      "factors": [
+        "فورما الضيف أفضل في آخر 5 مباريات (1.4 مقابل 3.0 نقطة لكل مباراة)"
+      ],
+      "status": "predicted"
+    },
+    {
+      "league_code": "I1",
+      "league_name": "Serie A",
+      "date": "2026-12-13",
+      "kickoff": "14:00",
+      "home": "Inter",
+      "away": "Torino",
+      "p_home": 0.7933,
+      "p_draw": 0.1546,
+      "p_away": 0.0522,
+      "pick": "home",
+      "confidence": "high",
+      "factors": [
+        "المضيف أقوى بـ 289 نقطة إيلو (شاملة أفضلية اللعب على أرضه)",
+        "فورما المضيف أفضل في آخر 5 مباريات (1.8 مقابل 1.0 نقطة لكل مباراة)",
+        "هجوم المضيف (2.5 هدف/مباراة) أمام دفاع الضيف (1.4 هدف/مباراة)"
+      ],
+      "status": "predicted"
+    },
+    {
+      "league_code": "I1",
+      "league_name": "Serie A",
+      "date": "2026-12-13",
+      "kickoff": "17:00",
+      "home": "Parma",
+      "away": "Fiorentina",
+      "p_home": 0.3379,
+      "p_draw": 0.3037,
+      "p_away": 0.3584,
+      "pick": "away",
+      "confidence": "low",
+      "factors": [
+        "الفريقان متقاربان في التقييم والفورما ومعدلات الأهداف"
+      ],
+      "status": "predicted"
+    },
+    {
+      "league_code": "I1",
+      "league_name": "Serie A",
+      "date": "2026-12-13",
+      "kickoff": "19:45",
+      "home": "Napoli",
+      "away": "Milan",
+      "p_home": 0.5664,
+      "p_draw": 0.2422,
+      "p_away": 0.1914,
+      "pick": "home",
+      "confidence": "high",
+      "factors": [
+        "المضيف أقوى بـ 112 نقطة إيلو (شاملة أفضلية اللعب على أرضه)",
+        "فورما المضيف أفضل في آخر 5 مباريات (2.0 مقابل 0.8 نقطة لكل مباراة)"
+      ],
+      "status": "predicted"
+    },
+    {
+      "league_code": "SP1",
+      "league_name": "La Liga",
+      "date": "2026-12-13",
+      "kickoff": "13:00",
+      "home": "Ath Madrid",
+      "away": "Valencia",
+      "p_home": 0.515,
+      "p_draw": 0.288,
+      "p_away": 0.1971,
+      "pick": "home",
+      "confidence": "medium",
+      "factors": [
+        "المضيف أقوى بـ 141 نقطة إيلو (شاملة أفضلية اللعب على أرضه)"
+      ],
+      "status": "predicted"
+    },
+    {
+      "league_code": "SP1",
+      "league_name": "La Liga",
+      "date": "2026-12-13",
+      "kickoff": "17:30",
+      "home": "Sociedad",
+      "away": "Getafe",
+      "p_home": 0.4387,
+      "p_draw": 0.2787,
+      "p_away": 0.2825,
+      "pick": "home",
+      "confidence": "low",
+      "factors": [
+        "المضيف أقوى بـ 59 نقطة إيلو (شاملة أفضلية اللعب على أرضه)",
+        "هجوم المضيف (1.6 هدف/مباراة) أمام دفاع الضيف (0.8 هدف/مباراة)"
+      ],
+      "status": "predicted"
+    },
+    {
+      "league_code": "SP1",
+      "league_name": "La Liga",
+      "date": "2026-12-13",
+      "kickoff": "20:00",
+      "home": "Real Madrid",
+      "away": "Osasuna",
+      "p_home": 0.761,
+      "p_draw": 0.183,
+      "p_away": 0.056,
+      "pick": "home",
+      "confidence": "high",
+      "factors": [
+        "المضيف أقوى بـ 288 نقطة إيلو (شاملة أفضلية اللعب على أرضه)",
+        "فورما المضيف أفضل في آخر 5 مباريات (2.4 مقابل 0.0 نقطة لكل مباراة)"
+      ],
+      "status": "predicted"
+    },
+    {
+      "league_code": "E0",
+      "league_name": "Premier League",
+      "date": "2026-12-13",
+      "kickoff": "16:30",
+      "home": "Coventry",
+      "away": "Aston Villa",
+      "status": "abstained",
+      "reason": "سجلّ غير كافٍ (المضيف 0، الضيف 10 مباريات)"
+    },
+    {
+      "league_code": "SP1",
+      "league_name": "La Liga",
+      "date": "2026-12-13",
+      "kickoff": "15:15",
+      "home": "La Coruna",
+      "away": "Ath Bilbao",
+      "status": "abstained",
+      "reason": "سجلّ غير كافٍ (المضيف 0، الضيف 10 مباريات)"
+    }
+  ],
+  "warnings": [],
+  "summary": [
+    "17 مباريات متوقعة عبر 5 دوريات. أقوى ترجيح: إنتر ميلان ضد تورينو - إنتر ميلان بنسبة 79%."
+  ],
+  "report": [
+    "scout: 19 fixtures for 2026-12-13 (on target date)",
+    "analyst: 7082 historical matches replayed, 19 fixtures featured",
+    "predictor: retrained (model age 23.2h > 20h), 5330 train / 1752 holdout",
+    "predictor: 17 predicted, 2 abstained",
+    "critic: all checks passed",
+    "pundit: summary written"
+  ]
+}
