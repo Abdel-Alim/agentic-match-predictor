@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T01:28:23.693740+00:00",
+  "generated_at": "2026-12-16T16:14:55.664648+00:00",
   "run_date": "2026-12-16",
   "fixture_date": "2026-12-16",
   "predictions": [],
@@ -11,7 +11,7 @@
   "report": [
     "scout: 0 fixtures for 2026-12-16 (لا توجد مباريات اليوم ولا ضمن نافذة البحث القادمة)",
     "analyst: 7082 historical matches replayed, 0 fixtures featured",
-    "predictor: retrained (model age 26.3h > 20h), 5330 train / 1752 holdout",
+    "predictor: reused fresh saved model",
     "predictor: 0 predicted, 0 abstained",
     "critic: all checks passed",
     "pundit: summary written"
