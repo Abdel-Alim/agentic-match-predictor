@@ -1,0 +1,134 @@
+{
+  "generated_at": "2026-12-26T11:51:46.793881+00:00",
+  "run_date": "2026-12-26",
+  "fixture_date": "2026-12-26",
+  "predictions": [
+    {
+      "league_code": "E0",
+      "league_name": "Premier League",
+      "date": "2026-12-26",
+      "kickoff": "12:30",
+      "home": "Aston Villa",
+      "away": "Leeds",
+      "p_home": 0.5511,
+      "p_draw": 0.2687,
+      "p_away": 0.1802,
+      "pick": "home",
+      "confidence": "high",
+      "factors": [
+        "المضيف أقوى بـ 138 نقطة إيلو (شاملة أفضلية اللعب على أرضه)",
+        "هجوم المضيف (1.8 هدف/مباراة) أمام دفاع الضيف (0.9 هدف/مباراة)"
+      ],
+      "status": "predicted"
+    },
+    {
+      "league_code": "E0",
+      "league_name": "Premier League",
+      "date": "2026-12-26",
+      "kickoff": "15:00",
+      "home": "Everton",
+      "away": "Sunderland",
+      "p_home": 0.4412,
+      "p_draw": 0.2663,
+      "p_away": 0.2924,
+      "pick": "home",
+      "confidence": "low",
+      "factors": [
+        "المضيف أقوى بـ 61 نقطة إيلو (شاملة أفضلية اللعب على أرضه)",
+        "فورما الضيف أفضل في آخر 5 مباريات (0.4 مقابل 1.6 نقطة لكل مباراة)"
+      ],
+      "status": "predicted"
+    },
+    {
+      "league_code": "E0",
+      "league_name": "Premier League",
+      "date": "2026-12-26",
+      "kickoff": "15:00",
+      "home": "Fulham",
+      "away": "Brighton",
+      "p_home": 0.3666,
+      "p_draw": 0.2938,
+      "p_away": 0.3396,
+      "pick": "home",
+      "confidence": "low",
+      "factors": [
+        "المضيف أقوى بـ 45 نقطة إيلو (شاملة أفضلية اللعب على أرضه)"
+      ],
+      "status": "predicted"
+    },
+    {
+      "league_code": "E0",
+      "league_name": "Premier League",
+      "date": "2026-12-26",
+      "kickoff": "15:00",
+      "home": "Ipswich",
+      "away": "Brentford",
+      "p_home": 0.2105,
+      "p_draw": 0.2618,
+      "p_away": 0.5277,
+      "pick": "away",
+      "confidence": "medium",
+      "factors": [
+        "الضيف أقوى بـ 60 نقطة إيلو (شاملة أفضلية اللعب على أرضه)",
+        "فورما الضيف أفضل في آخر 5 مباريات (0.2 مقابل 1.0 نقطة لكل مباراة)"
+      ],
+      "status": "predicted"
+    },
+    {
+      "league_code": "E0",
+      "league_name": "Premier League",
+      "date": "2026-12-26",
+      "kickoff": "15:00",
+      "home": "Tottenham",
+      "away": "Bournemouth",
+      "p_home": 0.2108,
+      "p_draw": 0.266,
+      "p_away": 0.5232,
+      "pick": "away",
+      "confidence": "medium",
+      "factors": [
+        "الضيف أقوى بـ 59 نقطة إيلو (شاملة أفضلية اللعب على أرضه)"
+      ],
+      "status": "predicted"
+    },
+    {
+      "league_code": "E0",
+      "league_name": "Premier League",
+      "date": "2026-12-26",
+      "kickoff": "20:00",
+      "home": "Newcastle",
+      "away": "Man City",
+      "p_home": 0.1896,
+      "p_draw": 0.2238,
+      "p_away": 0.5866,
+      "pick": "away",
+      "confidence": "high",
+      "factors": [
+        "الضيف أقوى بـ 83 نقطة إيلو (شاملة أفضلية اللعب على أرضه)"
+      ],
+      "status": "predicted"
+    },
+    {
+      "league_code": "E0",
+      "league_name": "Premier League",
+      "date": "2026-12-26",
+      "kickoff": "17:30",
+      "home": "Hull",
+      "away": "Liverpool",
+      "status": "abstained",
+      "reason": "سجلّ غير كافٍ (المضيف 0، الضيف 10 مباريات)"
+    }
+  ],
+  "warnings": [],
+  "summary": [
+    "6 مباريات متوقعة عبر 1 دوريات. أقوى ترجيح: نيوكاسل يونايتد ضد مانشستر سيتي - مانشستر سيتي بنسبة 59%."
+  ],
+  "report": [
+    "scout: 7 fixtures for 2026-12-26 (on target date)",
+    "analyst: 7082 historical matches replayed, 7 fixtures featured",
+    "predictor: retrained (model age 23.3h > 20h), 5330 train / 1752 holdout",
+    "predictor: 6 predicted, 1 abstained",
+    "critic: all checks passed",
+    "pundit: summary written"
+  ]
+}
