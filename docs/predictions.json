@@ -1,11 +1,57 @@
 {
-  "generated_at": "2026-12-28T14:44:15.118384+00:00",
-  "run_date": "2026-12-28",
-  "fixture_date": "2026-12-28",
-  "predictions": [],
+  "generated_at": "2026-12-29T13:50:54.559009+00:00",
+  "run_date": "2026-12-29",
+  "fixture_date": "2026-12-29",
+  "predictions": [
+    {
+      "league_code": "E0",
+      "league_name": "Premier League",
+      "date": "2026-12-29",
+      "kickoff": "19:30",
+      "home": "Tottenham",
+      "away": "Brighton",
+      "p_home": 0.2685,
+      "p_draw": 0.2792,
+      "p_away": 0.4523,
+      "pick": "away",
+      "confidence": "medium",
+      "factors": [
+        "فورما المضيف أفضل في آخر 5 مباريات (2.0 مقابل 1.2 نقطة لكل مباراة)"
+      ],
+      "status": "predicted"
+    },
+    {
+      "league_code": "E0",
+      "league_name": "Premier League",
+      "date": "2026-12-29",
+      "kickoff": "20:15",
+      "home": "Everton",
+      "away": "Man City",
+      "p_home": 0.1819,
+      "p_draw": 0.2102,
+      "p_away": 0.6079,
+      "pick": "away",
+      "confidence": "high",
+      "factors": [
+        "الضيف أقوى بـ 95 نقطة إيلو (شاملة أفضلية اللعب على أرضه)",
+        "فورما الضيف أفضل في آخر 5 مباريات (0.4 مقابل 1.6 نقطة لكل مباراة)",
+        "هجوم المضيف (1.5 هدف/مباراة) أمام دفاع الضيف (1.0 هدف/مباراة)"
+      ],
+      "status": "predicted"
+    },
+    {
+      "league_code": "E0",
+      "league_name": "Premier League",
+      "date": "2026-12-29",
+      "kickoff": "19:30",
+      "home": "Hull",
+      "away": "Leeds",
+      "status": "abstained",
+      "reason": "سجلّ غير كافٍ (المضيف 0، الضيف 10 مباريات)"
+    }
+  ],
   "warnings": [],
   "summary": [
-    "تعذّر إنتاج أي توقعات في هذا التشغيل.",
-    "لا توجد مباريات اليوم ولا ضمن نافذة البحث القادمة"
+    "2 مباريات متوقعة عبر 1 دوريات. أقوى ترجيح: إيفرتون ضد مانشستر سيتي - مانشستر سيتي بنسبة 61%."
   ]
 }
