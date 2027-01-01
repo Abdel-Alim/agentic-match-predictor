@@ -1,0 +1,38 @@
+{
+  "generated_at": "2027-01-01T13:53:15.532831+00:00",
+  "run_date": "2027-01-01",
+  "fixture_date": "2027-01-01",
+  "predictions": [
+    {
+      "league_code": "E0",
+      "league_name": "Premier League",
+      "date": "2027-01-01",
+      "kickoff": "20:00",
+      "home": "Leeds",
+      "away": "Everton",
+      "p_home": 0.4572,
+      "p_draw": 0.2591,
+      "p_away": 0.2837,
+      "pick": "home",
+      "confidence": "medium",
+      "factors": [
+        "المضيف أقوى بـ 72 نقطة إيلو (شاملة أفضلية اللعب على أرضه)",
+        "فورما المضيف أفضل في آخر 5 مباريات (1.6 مقابل 0.4 نقطة لكل مباراة)",
+        "دفاع الضيف يستقبل أقل (1.7) مما يسجّل المضيف (1.2)"
+      ],
+      "status": "predicted"
+    }
+  ],
+  "warnings": [],
+  "summary": [
+    "1 مباريات متوقعة عبر 1 دوريات. أقوى ترجيح: ليدز يونايتد ضد إيفرتون - ليدز يونايتد بنسبة 46%."
+  ],
+  "report": [
+    "scout: 1 fixtures for 2027-01-01 (on target date)",
+    "analyst: 7082 historical matches replayed, 1 fixtures featured",
+    "predictor: retrained (model age 24.5h > 20h), 5330 train / 1752 holdout",
+    "predictor: 1 predicted, 0 abstained",
+    "critic: all checks passed",
+    "pundit: summary written"
+  ]
+}
